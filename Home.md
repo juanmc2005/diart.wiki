@@ -32,3 +32,7 @@ Welcome to the diart wiki! This will serve as a mix of documentation and tutoria
   - Keeping predictions in disk/RAM
   - Streaming plots
   - Custom sinks
+
+### Other topics
+
+- Quick intro to ReactiveX
