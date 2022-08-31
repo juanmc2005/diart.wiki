@@ -14,11 +14,11 @@ Welcome to the diart wiki! This will serve as a mix of documentation and tutoria
 
 ### Getting started
 
-- Audio sources
-  - Local files
-  - Local Microphone
-  - Remote audio
-  - Custom sources
+- [Audio sources](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Audio-sources)
+  - [Local files](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Audio-sources#local-files)
+  - [Local microphone](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Audio-sources#local-microphone)
+  - [Remote audio](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Audio-sources#remote-audio)
+  - [Custom sources](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Audio-sources#custom-sources)
 - Out-of-the-box pipeline
 - Streaming inference
 - Benchmark on a dataset
