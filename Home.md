@@ -26,7 +26,7 @@ Welcome to the diart wiki! This will serve as a mix of documentation and tutoria
 
 ### Advanced topics
 
-- Custom models
+- [Custom models](https://github.com/juanmc2005/StreamingSpeakerDiarization/wiki/Custom-models)
 - Custom pipelines (blocks & operators)
 - Handling outputs (sinks)
   - Keeping predictions in disk/RAM
