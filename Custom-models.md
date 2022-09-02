@@ -1,11 +1,11 @@
-Diart is also compatible with models that are not trained with pyannote.audio.
+Diart is compatible with models that are not trained with pyannote.audio.
 However, an additional effort is required from the user so that the 3rd party model satisfies the expected interface.
-This allows diart to run without knowing how the models actually work internally.
+This allows diart to run without knowing how models actually work internally.
 
 ## Segmentation
 
 A segmentation model must ingest a batch of audio chunks and return the corresponding per-speaker activity probabilities across time.
-It must also define the expected sample rate and duration of its inputs.
+It must also define the expected sample rate and duration of its inputs so that the pipeline knows how to format the audio stream.
 
 ### Example
 
