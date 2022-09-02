@@ -10,6 +10,8 @@ In the rest of this page we'll take a look at the available sources that you can
 
 ## Local files
 
+**TODO:** This will change in version 0.6.
+
 Audio files stored in your computer can be streamed with `FileAudioSource`. This source also does the chunking for you so it needs to know the chunk duration and the step between chunks.
 
 Here we create an audio source for a file "recording.wav" and start streaming audio chunks of 5s with a step of 500ms:
